@@ -1,0 +1,9 @@
+Godir is a Go port of dirsearch (https://github.com/maurosoria/dirsearch),
+originally written by Mauro Soria and contributors.
+
+The embedded wordlists (db/dicc.txt, db/categories/, db/templates/) and
+user-agent list (db/user-agents.txt) are taken from the upstream dirsearch
+project. CLI behavior and flag names follow upstream where ported.
+
+dirsearch and Godir are free software licensed under the GNU General
+Public License version 2. See the LICENSE file for the full text.
